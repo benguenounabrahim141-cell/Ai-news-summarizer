@@ -105,7 +105,7 @@
     },
     {
       "parameters": {
-        "chatId": "5317917727",
+        "chatId": "chat-id",
         "text": "={{ $json.summaries.map(s => s.text).join(\"\\n\\n\") }}",
         "additionalFields": {}
       },
